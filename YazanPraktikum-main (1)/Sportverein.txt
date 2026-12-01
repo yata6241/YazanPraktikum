@@ -1,0 +1,7 @@
+Daten des Sportvereins
+Name des Sportvereins:               lernen
+Ort des Sportvereins:                lernen
+Anzahl Mitglieder:                   121212
+Anzahl ehemaliger Mitglieder:        1212
+Sportarten:                          ddd
+
