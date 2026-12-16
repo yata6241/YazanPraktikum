@@ -1,0 +1,49 @@
+src/business/Sportverein.java
+  if (sportarten == null) {
+        throw new IllegalArgumentException(
+                "Die Sportarten dürfen nicht null sein!");
+    }
+    
+    
+    
+    
+    
+    
+    test/business
+  package business;
+
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import org.junit.jupiter.api.Test;
+
+class SportvereinTest {
+
+    @Test
+    void testKonstruktorMitGueltigenDaten() {
+
+        Sportverein sportverein = new Sportverein(
+                "SV Bochum",
+                "Bochum",
+                350,
+                120,
+                new String[] {"Fussball", "Handball", "Tennis"}
+        );
+
+        assertTrue(sportverein.getName().equals("SV Bochum"));
+    }
+
+    @Test
+    void testKonstruktorMitNullSportarten() {
+
+        assertThrows(IllegalArgumentException.class, () ->
+                new Sportverein(
+                        "SV Bochum",
+                        "Bochum",
+                        350,
+                        120,
+                        null
+                )
+        );
+    }
+}
